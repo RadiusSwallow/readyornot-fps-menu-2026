@@ -1,0 +1,9 @@
+name: sh-22td51345f
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh check.sh
+# page-22td-51345f
