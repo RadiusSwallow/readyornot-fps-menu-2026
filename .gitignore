@@ -1,0 +1,7 @@
+# 22td-51345f
+*.tsbuildinfo
+.DS_Store
+*.luac
+*.out
+bin/
+# page-22td-51345f
